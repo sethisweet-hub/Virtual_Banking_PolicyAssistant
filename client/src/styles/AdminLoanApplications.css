@@ -1,0 +1,601 @@
+.admin-loan-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.admin-loan-content {
+  margin-left: 250px;
+  width: calc(100% - 250px);
+  padding: 35px;
+  box-sizing: border-box;
+}
+
+.admin-loan-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 25px;
+}
+
+.admin-loan-header h1 {
+  margin: 0 0 7px;
+  font-size: 30px;
+  color: #111827;
+}
+
+.admin-loan-header p {
+  margin: 0;
+  color: #6b7280;
+}
+
+.refresh-btn {
+  border: none;
+  background: white;
+  color: #2563eb;
+
+  border: 1px solid #dbeafe;
+
+  padding: 11px 16px;
+
+  border-radius: 8px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.loan-stats {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+
+  margin-bottom: 25px;
+}
+
+.loan-stat-card {
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 12px;
+
+  border: 1px solid #e5e7eb;
+}
+
+.loan-stat-card span {
+  display: block;
+
+  font-size: 13px;
+  color: #6b7280;
+
+  margin-bottom: 10px;
+}
+
+.loan-stat-card strong {
+  font-size: 27px;
+  color: #111827;
+}
+
+.pending-stat strong {
+  color: #d97706;
+}
+
+.review-stat strong {
+  color: #2563eb;
+}
+
+.approved-stat strong {
+  color: #059669;
+}
+
+.rejected-stat strong {
+  color: #dc2626;
+}
+
+.loan-controls {
+  display: flex;
+  gap: 15px;
+
+  margin-bottom: 20px;
+}
+
+.loan-search {
+  flex: 1;
+
+  background: white;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 9px;
+
+  padding: 12px 15px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.loan-search svg {
+  color: #6b7280;
+}
+
+.loan-search input {
+  width: 100%;
+
+  border: none;
+  outline: none;
+
+  font-size: 14px;
+}
+
+.loan-controls select {
+  background: white;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 9px;
+
+  padding: 0 15px;
+
+  outline: none;
+
+  min-width: 160px;
+}
+
+.loan-table-container {
+  background: white;
+
+  border-radius: 14px;
+
+  border: 1px solid #e5e7eb;
+
+  overflow-x: auto;
+}
+
+.loan-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.loan-table th {
+  background: #f8fafc;
+
+  padding: 15px;
+
+  text-align: left;
+
+  font-size: 12px;
+
+  color: #6b7280;
+
+  text-transform: uppercase;
+}
+
+.loan-table td {
+  padding: 16px 15px;
+
+  border-top: 1px solid #f1f5f9;
+
+  font-size: 13px;
+
+  color: #374151;
+}
+
+.applicant-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.applicant-cell strong {
+  color: #111827;
+}
+
+.applicant-cell span {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.admin-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+
+  padding: 6px 9px;
+
+  border-radius: 20px;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.admin-status.pending {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.admin-status.under-review {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.admin-status.approved {
+  background: #ecfdf5;
+  color: #059669;
+}
+
+.admin-status.rejected {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.view-btn {
+  border: none;
+
+  background: #eff6ff;
+
+  color: #2563eb;
+
+  padding: 8px 12px;
+
+  border-radius: 7px;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.view-btn:hover {
+  background: #dbeafe;
+}
+
+.table-message {
+  padding: 60px;
+
+  text-align: center;
+
+  color: #6b7280;
+}
+
+/* MODAL */
+
+.loan-modal-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(15, 23, 42, 0.55);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 25px;
+
+  z-index: 9999;
+}
+
+.loan-modal {
+  background: white;
+
+  width: min(900px, 100%);
+
+  max-height: 90vh;
+
+  border-radius: 16px;
+
+  overflow: hidden;
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.modal-header {
+  padding: 22px 25px;
+
+  display: flex;
+  justify-content: space-between;
+
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.modal-header h2 {
+  margin: 0 0 5px;
+
+  color: #111827;
+}
+
+.modal-header p {
+  margin: 0;
+
+  color: #6b7280;
+
+  font-size: 12px;
+}
+
+.close-modal {
+  border: none;
+
+  background: #f3f4f6;
+
+  width: 35px;
+  height: 35px;
+
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  color: #374151;
+}
+
+.modal-body {
+  padding: 25px;
+
+  overflow-y: auto;
+
+  max-height: calc(90vh - 90px);
+}
+
+.detail-section {
+  margin-bottom: 25px;
+}
+
+.detail-section h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  margin: 0 0 15px;
+
+  color: #111827;
+
+  font-size: 17px;
+}
+
+.details-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 12px;
+}
+
+.details-grid div {
+  background: #f8fafc;
+
+  padding: 13px;
+
+  border-radius: 8px;
+}
+
+.details-grid span {
+  display: block;
+
+  font-size: 11px;
+
+  color: #6b7280;
+
+  margin-bottom: 5px;
+}
+
+.details-grid strong {
+  color: #111827;
+
+  font-size: 13px;
+}
+
+.address-text {
+  background: #f8fafc;
+
+  padding: 14px;
+
+  border-radius: 8px;
+
+  color: #374151;
+
+  line-height: 1.6;
+}
+
+.documents-admin-list {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 10px;
+}
+
+.admin-document {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  padding: 12px;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 8px;
+}
+
+.admin-document svg {
+  color: #2563eb;
+}
+
+.document-submitted {
+  margin-left: auto;
+
+  color: #059669;
+
+  font-size: 11px;
+
+  font-weight: 600;
+}
+
+.document-pending {
+  margin-left: auto;
+
+  color: #d97706;
+
+  font-size: 11px;
+
+  font-weight: 600;
+}
+
+.detail-section label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  margin-top: 15px;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  color: #374151;
+}
+
+.detail-section textarea {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 8px;
+
+  padding: 11px;
+
+  resize: vertical;
+
+  outline: none;
+}
+
+.detail-section textarea:focus {
+  border-color: #2563eb;
+}
+
+.status-actions {
+  border-top: 1px solid #e5e7eb;
+
+  padding-top: 20px;
+}
+
+.status-actions h3 {
+  margin-bottom: 15px;
+}
+
+.status-buttons {
+  display: flex;
+
+  gap: 10px;
+}
+
+.status-buttons button {
+  flex: 1;
+
+  border: none;
+
+  padding: 12px;
+
+  border-radius: 8px;
+
+  color: white;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 7px;
+}
+
+.status-buttons button:disabled {
+  opacity: 0.5;
+
+  cursor: not-allowed;
+}
+
+.review-btn {
+  background: #2563eb;
+}
+
+.approve-btn {
+  background: #059669;
+}
+
+.reject-btn {
+  background: #dc2626;
+}
+
+@media (max-width: 1100px) {
+  .loan-stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  .admin-loan-content {
+    margin-left: 0;
+
+    width: 100%;
+
+    padding: 20px;
+  }
+
+  .loan-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .loan-controls {
+    flex-direction: column;
+  }
+
+  .loan-controls select {
+    height: 45px;
+  }
+
+  .details-grid,
+  .documents-admin-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .admin-loan-header {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 15px;
+  }
+
+  .loan-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .status-buttons {
+    flex-direction: column;
+  }
+
+  .loan-modal-overlay {
+    padding: 10px;
+  }
+
+  .modal-body {
+    padding: 18px;
+  }
+}

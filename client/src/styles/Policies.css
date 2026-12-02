@@ -1,0 +1,130 @@
+.policies-page {
+  min-height: 100vh;
+  background: #f5f8fd;
+  display: flex;
+}
+
+.policies-content {
+  flex: 1;
+  padding: 45px;
+  margin-left: 220px;
+}
+
+.policies-header h1 {
+  color: #0a3d91;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.policies-header p {
+  color: #666;
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+.policy-search {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+}
+
+.policy-search input {
+  flex: 1;
+  padding: 14px 18px;
+  border: 1px solid #d8dee8;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+.policy-search input:focus {
+  border-color: #0a3d91;
+}
+
+.policy-search select {
+  width: 200px;
+  padding: 14px;
+  border: 1px solid #d8dee8;
+  border-radius: 8px;
+  font-size: 15px;
+  background: white;
+}
+
+.policy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.policy-card {
+  background: white;
+  padding: 28px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+  transition: 0.3s;
+}
+
+.policy-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.policy-card h2 {
+  color: #0a3d91;
+  margin-bottom: 12px;
+}
+
+.policy-card span {
+  display: inline-block;
+  background: #e4efff;
+  color: #0a3d91;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.policy-card p {
+  color: #666;
+  line-height: 1.7;
+  min-height: 70px;
+}
+
+.policy-card button {
+  margin-top: 15px;
+  padding: 11px 20px;
+  border: none;
+  border-radius: 7px;
+  background: #0a3d91;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.policy-card button:hover {
+  background: #082f70;
+}
+
+@media (max-width: 900px) {
+  .policies-content {
+    margin-left: 0;
+    padding: 25px;
+  }
+
+  .policy-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .policy-search {
+    flex-direction: column;
+  }
+
+  .policy-search select {
+    width: 100%;
+  }
+}

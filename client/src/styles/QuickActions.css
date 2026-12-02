@@ -1,0 +1,53 @@
+.quick-actions{
+    margin-top:40px;
+}
+
+.quick-actions h2{
+    color:#0A3D91;
+    margin-bottom:25px;
+}
+
+.action-buttons{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.action-card{
+    background:white;
+    border-radius:15px;
+    padding:30px;
+    text-decoration:none;
+    color:#333;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.action-card:hover{
+    transform:translateY(-6px);
+}
+
+.action-card svg{
+    font-size:45px;
+    color:#0A3D91;
+    margin-bottom:20px;
+}
+
+.action-card h3{
+    color:#0A3D91;
+    margin-bottom:10px;
+}
+
+.action-card p{
+    color:#666;
+    line-height:24px;
+}
+
+@media(max-width:900px){
+
+.action-buttons{
+    grid-template-columns:1fr;
+}
+
+}

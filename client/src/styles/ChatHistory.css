@@ -1,0 +1,134 @@
+.user-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f7fc;
+}
+
+.history-content {
+  margin-left: 233px;
+  width: calc(100% - 233px);
+  padding: 40px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.history-header {
+  background: white;
+  border-radius: 14px;
+  padding: 25px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+  margin-bottom: 25px;
+}
+
+.history-header h1 {
+  margin: 0 0 8px;
+  color: #0b3d91;
+  font-size: 30px;
+}
+
+.history-header p {
+  margin: 0;
+  color: #666;
+}
+
+.history-header-icon {
+  font-size: 42px;
+  color: #0b3d91;
+}
+
+.history-message {
+  background: white;
+  padding: 40px;
+  border-radius: 14px;
+  text-align: center;
+  color: #666;
+}
+
+.empty-history {
+  background: white;
+  border-radius: 14px;
+  padding: 70px 30px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.empty-history svg {
+  font-size: 55px;
+  color: #0b3d91;
+  margin-bottom: 15px;
+}
+
+.empty-history h2 {
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.empty-history p {
+  color: #777;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.history-card {
+  background: white;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.history-message-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.message-icon {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-icon {
+  background: #e7efff;
+  color: #0b3d91;
+}
+
+.ai-icon {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.message-content {
+  flex: 1;
+}
+
+.message-label {
+  font-size: 13px;
+  font-weight: bold;
+  color: #555;
+}
+
+.message-content p {
+  margin: 6px 0 0;
+  line-height: 1.6;
+  color: #333;
+}
+
+.chat-date {
+  border-top: 1px solid #eee;
+  padding-top: 12px;
+  color: #888;
+  font-size: 12px;
+  text-align: right;
+}

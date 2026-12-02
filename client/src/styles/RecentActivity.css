@@ -1,0 +1,26 @@
+.recent-activity{
+    margin-top:45px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.recent-activity h2{
+    color:#0A3D91;
+    margin-bottom:20px;
+}
+
+.recent-activity ul{
+    list-style:none;
+}
+
+.recent-activity li{
+    padding:15px 0;
+    border-bottom:1px solid #eee;
+    color:#555;
+}
+
+.recent-activity li:last-child{
+    border-bottom:none;
+}

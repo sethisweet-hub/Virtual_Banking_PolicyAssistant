@@ -1,0 +1,162 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.login-page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0A3D91,#1E88E5);
+    padding:30px;
+}
+
+.login-card{
+    width:450px;
+    background:#fff;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 15px 40px rgba(0,0,0,.2);
+}
+
+.login-logo{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    margin-bottom:20px;
+}
+
+.login-logo svg{
+    font-size:35px;
+    color:#0A3D91;
+}
+
+.login-logo h2{
+    color:#0A3D91;
+    font-size:24px;
+}
+
+.login-card h1{
+    text-align:center;
+    color:#0A3D91;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#666;
+    margin-bottom:35px;
+}
+
+.input-group{
+    position:relative;
+    margin-bottom:20px;
+}
+
+.input-icon{
+    position:absolute;
+    top:50%;
+    left:18px;
+    transform:translateY(-50%);
+    color:#0A3D91;
+}
+
+.input-group input{
+    width:100%;
+    padding:15px 15px 15px 50px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+    transition:.3s;
+}
+
+.input-group input:focus{
+    border-color:#0A3D91;
+    box-shadow:0 0 8px rgba(10,61,145,.2);
+}
+
+.login-options{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+    font-size:15px;
+}
+
+.login-options a{
+    text-decoration:none;
+    color:#0A3D91;
+    font-weight:600;
+}
+
+.login-btn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#0A3D91;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-btn:hover{
+    background:#1565C0;
+}
+
+.divider{
+    text-align:center;
+    margin:30px 0;
+    position:relative;
+}
+
+.divider::before{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:1px;
+    background:#ddd;
+    left:0;
+    top:50%;
+}
+
+.divider span{
+    background:white;
+    padding:0 15px;
+    position:relative;
+    color:#777;
+}
+
+.bottom-text{
+    text-align:center;
+    color:#555;
+}
+
+.bottom-text a{
+    margin-left:8px;
+    color:#0A3D91;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.bottom-text a:hover{
+    text-decoration:underline;
+}
+
+@media(max-width:500px){
+
+.login-card{
+    width:100%;
+    padding:30px;
+}
+
+.login-logo h2{
+    font-size:20px;
+}
+
+}

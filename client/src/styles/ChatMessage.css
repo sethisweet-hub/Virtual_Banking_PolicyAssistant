@@ -1,0 +1,36 @@
+.message{
+
+    max-width:70%;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:15px;
+
+}
+
+
+.message p{
+
+    margin-top:8px;
+    line-height:22px;
+
+}
+
+
+
+.user-message{
+
+    margin-left:auto;
+    background:#0A3D91;
+    color:white;
+
+}
+
+
+
+.ai-message{
+
+    margin-right:auto;
+    background:#e8eefc;
+    color:#333;
+
+}

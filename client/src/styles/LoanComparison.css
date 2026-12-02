@@ -1,0 +1,371 @@
+.loan-comparison-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.loan-comparison-page {
+  flex: 1;
+  margin-left: 250px;
+  padding: 35px;
+  min-width: 0;
+}
+
+/* ============================
+   HEADER
+============================ */
+
+.loan-page-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.loan-header-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 15px;
+  background: #e8f0ff;
+  color: #315efb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+}
+
+.loan-page-header h1 {
+  margin: 0;
+  font-size: 30px;
+  color: #182230;
+}
+
+.loan-page-header p {
+  margin: 7px 0 0;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+/* ============================
+   LOAN AMOUNT
+============================ */
+
+.loan-amount-card {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+}
+
+.loan-amount-card h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #1f2937;
+}
+
+.loan-amount-card p {
+  margin: 6px 0 0;
+  color: #777;
+}
+
+.amount-input-wrapper {
+  display: flex;
+  align-items: center;
+  border: 2px solid #dce2ea;
+  border-radius: 10px;
+  padding: 0 14px;
+  height: 50px;
+  width: 260px;
+  color: #315efb;
+}
+
+.amount-input-wrapper input {
+  border: none;
+  outline: none;
+  width: 100%;
+  padding: 10px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* ============================
+   SECTION HEADING
+============================ */
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  color: #1f2937;
+  font-size: 21px;
+}
+
+.section-heading p {
+  margin: 6px 0 0;
+  color: #777;
+  font-size: 14px;
+}
+
+.section-heading > span {
+  background: #e8f0ff;
+  color: #315efb;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ============================
+   LOAN SELECTION
+============================ */
+
+.select-loans-section {
+  margin-bottom: 35px;
+}
+
+.loan-selection-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.loan-select-card {
+  position: relative;
+  background: white;
+  border: 2px solid transparent;
+  border-radius: 17px;
+  padding: 20px;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.25s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.loan-select-card:hover {
+  transform: translateY(-3px);
+  border-color: #cdd8ff;
+}
+
+.loan-select-card.selected {
+  border-color: #315efb;
+  background: #f8faff;
+}
+
+.loan-icon {
+  width: 48px;
+  height: 48px;
+  background: #edf2ff;
+  color: #315efb;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.loan-select-content h3 {
+  margin: 0;
+  color: #1f2937;
+  font-size: 17px;
+}
+
+.loan-select-content p {
+  color: #777;
+  line-height: 1.5;
+  min-height: 43px;
+  font-size: 13px;
+}
+
+.loan-select-content strong {
+  color: #315efb;
+}
+
+.selected-check {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  color: #315efb;
+  font-size: 19px;
+}
+
+/* ============================
+   COMPARISON
+============================ */
+
+.comparison-section {
+  margin-bottom: 35px;
+}
+
+.comparison-table-wrapper {
+  background: white;
+  border-radius: 18px;
+  overflow-x: auto;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.comparison-table th,
+.comparison-table td {
+  padding: 18px 20px;
+  border-bottom: 1px solid #edf0f5;
+  text-align: left;
+}
+
+.comparison-table th {
+  background: #f8faff;
+  color: #1f2937;
+  font-size: 15px;
+}
+
+.comparison-table td:first-child {
+  font-weight: 600;
+  color: #555;
+}
+
+.comparison-table td {
+  color: #555;
+}
+
+.table-loan-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.table-loan-title span {
+  color: #315efb;
+}
+
+.emi-value {
+  color: #315efb;
+}
+
+/* ============================
+   RECOMMENDATION
+============================ */
+
+.recommendation-section {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.recommendation-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.recommendation-header > svg {
+  color: #22a06b;
+  font-size: 28px;
+}
+
+.recommendation-header h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #1f2937;
+}
+
+.recommendation-header p {
+  margin: 5px 0 0;
+  color: #777;
+  font-size: 14px;
+}
+
+.recommendation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.recommendation-card {
+  border: 1px solid #e3e7ef;
+  border-radius: 14px;
+  padding: 20px;
+  background: #fafbff;
+}
+
+.recommendation-card span {
+  color: #777;
+  font-size: 13px;
+}
+
+.recommendation-card h3 {
+  margin: 9px 0;
+  color: #315efb;
+}
+
+.recommendation-card p {
+  margin: 0;
+  font-weight: 600;
+  color: #333;
+}
+
+.recommendation-note {
+  margin-top: 20px;
+  padding: 14px;
+  background: #fff8e8;
+  border-radius: 10px;
+  color: #775b18;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* ============================
+   RESPONSIVE
+============================ */
+
+@media (max-width: 1100px) {
+  .loan-selection-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  .loan-comparison-page {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .loan-amount-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .amount-input-wrapper {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .loan-selection-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .recommendation-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .loan-page-header h1 {
+    font-size: 24px;
+  }
+}

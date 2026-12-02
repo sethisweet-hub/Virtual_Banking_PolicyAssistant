@@ -1,0 +1,37 @@
+.statistics{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+    padding:80px;
+    background:white;
+}
+
+.stat-card{
+    background:#F5F8FD;
+    padding:40px;
+    border-radius:18px;
+    text-align:center;
+    transition:.3s;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.stat-card:hover{
+    transform:translateY(-8px);
+}
+
+.stat-card svg{
+    font-size:45px;
+    color:#0A3D91;
+    margin-bottom:20px;
+}
+
+.stat-card h2{
+    font-size:40px;
+    color:#0A3D91;
+    margin-bottom:10px;
+}
+
+.stat-card p{
+    color:#666;
+    font-size:18px;
+}

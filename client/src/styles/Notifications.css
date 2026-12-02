@@ -1,0 +1,413 @@
+/* =========================================
+   PAGE
+========================================= */
+
+.notifications-page {
+  margin-left: 280px;
+  min-height: 100vh;
+  padding: 38px 42px;
+  background: #f5f7fb;
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.notification-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.notification-header h1 {
+  margin: 0;
+  font-size: 30px;
+  color: #172554;
+}
+
+.notification-header p {
+  margin-top: 8px;
+  color: #64748b;
+  font-size: 15px;
+}
+
+.notification-refresh {
+  border: none;
+  background: #172554;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+
+/* =========================================
+   GRID
+========================================= */
+
+.notification-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+
+/* =========================================
+   FORM CARD
+========================================= */
+
+.notification-form-card,
+.notification-stat-card,
+.notifications-list-card {
+  background: white;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.05);
+}
+
+.notification-form-card {
+  padding: 28px;
+}
+
+.card-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.card-title > svg {
+  font-size: 25px;
+  color: #1d4ed8;
+}
+
+.card-title h2 {
+  margin: 0;
+  color: #172554;
+}
+
+.card-title p {
+  margin: 5px 0 0;
+  color: #64748b;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #d8dee9;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 14px;
+  outline: none;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+
+/* =========================================
+   SEND BUTTON
+========================================= */
+
+.send-notification-btn {
+  width: 100%;
+  border: none;
+  background: #1d4ed8;
+  color: white;
+  padding: 13px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  cursor: pointer;
+}
+
+.send-notification-btn:hover {
+  background: #1e40af;
+}
+
+.send-notification-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
+/* =========================================
+   STAT CARD
+========================================= */
+
+.notification-stat-card {
+  padding: 30px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.notification-stat-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: #dbeafe;
+  color: #1d4ed8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.notification-stat-card h3 {
+  color: #475569;
+  margin: 5px 0;
+}
+
+.notification-stat-card strong {
+  font-size: 42px;
+  color: #172554;
+}
+
+.notification-stat-card p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+
+/* =========================================
+   LIST CARD
+========================================= */
+
+.notifications-list-card {
+  padding: 28px;
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.list-header h2 {
+  margin: 0;
+  color: #172554;
+}
+
+.list-header p {
+  margin: 6px 0 0;
+  color: #64748b;
+}
+
+
+/* =========================================
+   DELETE ALL
+========================================= */
+
+.delete-all-btn {
+  border: none;
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+
+/* =========================================
+   NOTIFICATION ITEM
+========================================= */
+
+.notification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.notification-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 18px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #fafcff;
+}
+
+.notification-icon {
+  min-width: 45px;
+  height: 45px;
+  border-radius: 10px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notification-content {
+  flex: 1;
+}
+
+.notification-item-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.notification-item-header h3 {
+  margin: 0;
+  color: #172554;
+}
+
+.notification-content > p {
+  color: #475569;
+  margin: 10px 0;
+  line-height: 1.5;
+}
+
+
+/* =========================================
+   TYPE
+========================================= */
+
+.notification-type {
+  font-size: 11px;
+  padding: 4px 9px;
+  border-radius: 20px;
+  background: #e2e8f0;
+  color: #334155;
+}
+
+
+/* =========================================
+   META
+========================================= */
+
+.notification-meta {
+  display: flex;
+  gap: 25px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.notification-meta span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+
+/* =========================================
+   DELETE
+========================================= */
+
+.notification-delete-btn {
+  border: none;
+  background: #fee2e2;
+  color: #dc2626;
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+/* =========================================
+   EMPTY / LOADING
+========================================= */
+
+.notification-empty,
+.notification-loading {
+  text-align: center;
+  padding: 60px 20px;
+  color: #64748b;
+}
+
+.notification-empty svg,
+.notification-loading svg {
+  font-size: 38px;
+  color: #94a3b8;
+  margin-bottom: 10px;
+}
+
+.notification-empty h3 {
+  color: #334155;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+  .notifications-page {
+    margin-left: 0;
+    padding: 25px;
+  }
+
+  .notification-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .notification-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .notification-item {
+    flex-direction: column;
+  }
+
+  .notification-meta {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+}

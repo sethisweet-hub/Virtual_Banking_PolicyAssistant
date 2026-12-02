@@ -1,0 +1,123 @@
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:120px 80px 80px;
+    background:linear-gradient(to right,#F5F8FD,#EAF2FF);
+}
+
+.hero-left{
+    width:55%;
+}
+
+.hero-badge{
+    background:#D9E9FF;
+    color:#0A3D91;
+    padding:10px 18px;
+    border-radius:30px;
+    font-weight:600;
+}
+
+.hero-left h1{
+    margin:30px 0 20px;
+    font-size:58px;
+    color:#0A3D91;
+    line-height:1.2;
+}
+
+.hero-left p{
+    color:#555;
+    font-size:20px;
+    line-height:34px;
+}
+
+.hero-buttons{
+    margin-top:40px;
+    display:flex;
+    gap:20px;
+}
+
+.primary-btn,
+.secondary-btn{
+    padding:15px 30px;
+    border:none;
+    border-radius:10px;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    transition:.3s;
+}
+
+.primary-btn{
+    background:#0A3D91;
+    color:white;
+}
+
+.primary-btn:hover{
+    background:#062c6d;
+}
+
+.secondary-btn{
+    background:white;
+    color:#0A3D91;
+    border:2px solid #0A3D91;
+}
+
+.secondary-btn:hover{
+    background:#0A3D91;
+    color:white;
+}
+
+.hero-info{
+    margin-top:35px;
+    display:flex;
+    gap:40px;
+}
+
+.hero-info div{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:#0A3D91;
+    font-weight:600;
+}
+
+.hero-right{
+    width:40%;
+    display:flex;
+    justify-content:center;
+}
+
+.chat-card{
+    width:380px;
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 12px 30px rgba(0,0,0,.12);
+}
+
+.chat-header{
+    font-size:20px;
+    font-weight:bold;
+    color:#0A3D91;
+    margin-bottom:25px;
+}
+
+.message{
+    padding:14px;
+    border-radius:12px;
+    margin-bottom:15px;
+    line-height:28px;
+}
+
+.user{
+    background:#D9E9FF;
+}
+
+.bot{
+    background:#F1F4F8;
+}

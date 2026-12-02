@@ -1,0 +1,294 @@
+.loan-applications-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.loan-applications-content {
+  margin-left: 250px;
+  width: calc(100% - 250px);
+  padding: 35px;
+  box-sizing: border-box;
+}
+
+.applications-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 25px;
+}
+
+.applications-header h1 {
+  margin: 0 0 7px;
+  color: #111827;
+  font-size: 29px;
+}
+
+.applications-header p {
+  margin: 0;
+  color: #6b7280;
+}
+
+.new-loan-btn {
+  border: none;
+  background: #2563eb;
+  color: white;
+
+  padding: 12px 18px;
+
+  border-radius: 9px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.new-loan-btn:hover {
+  background: #1d4ed8;
+}
+
+.application-search {
+  background: white;
+  border-radius: 12px;
+
+  padding: 13px 16px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 25px;
+
+  border: 1px solid #e5e7eb;
+}
+
+.application-search svg {
+  color: #6b7280;
+}
+
+.application-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+
+  font-size: 14px;
+}
+
+.applications-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.application-card {
+  background: white;
+  border-radius: 15px;
+
+  padding: 22px;
+
+  border: 1px solid #e5e7eb;
+
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.04);
+}
+
+.application-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  gap: 15px;
+
+  margin-bottom: 20px;
+}
+
+.application-card-header h3 {
+  margin: 0 0 6px;
+  color: #111827;
+}
+
+.application-card-header span {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.status-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 7px 10px;
+
+  border-radius: 20px;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+.status-badge.pending {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.status-badge.under-review {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.status-badge.approved {
+  background: #ecfdf5;
+  color: #059669;
+}
+
+.status-badge.rejected {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.application-info {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 10px;
+
+  padding: 15px;
+
+  background: #f8fafc;
+  border-radius: 10px;
+
+  margin-bottom: 15px;
+}
+
+.application-info div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.application-info span {
+  font-size: 11px;
+  color: #6b7280;
+}
+
+.application-info strong {
+  font-size: 14px;
+  color: #111827;
+}
+
+.admin-remark,
+.rejection-message {
+  padding: 12px;
+  border-radius: 8px;
+
+  margin-bottom: 15px;
+}
+
+.admin-remark {
+  background: #eff6ff;
+  color: #1e40af;
+}
+
+.rejection-message {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.admin-remark p,
+.rejection-message p {
+  margin: 5px 0 0;
+  font-size: 13px;
+}
+
+.view-application-btn {
+  width: 100%;
+
+  padding: 11px;
+
+  background: white;
+
+  border: 1px solid #2563eb;
+  border-radius: 8px;
+
+  color: #2563eb;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.view-application-btn:hover {
+  background: #eff6ff;
+}
+
+.empty-applications {
+  background: white;
+  border-radius: 15px;
+
+  padding: 60px 20px;
+
+  text-align: center;
+}
+
+.empty-applications h3 {
+  color: #111827;
+}
+
+.empty-applications p {
+  color: #6b7280;
+}
+
+.empty-applications button {
+  margin-top: 15px;
+
+  padding: 11px 20px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #2563eb;
+  color: white;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+@media (max-width: 950px) {
+  .loan-applications-content {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .applications-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .loan-applications-content {
+    padding: 20px;
+  }
+
+  .applications-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .application-info {
+    grid-template-columns: 1fr;
+  }
+
+  .application-card-header {
+    flex-direction: column;
+  }
+}
